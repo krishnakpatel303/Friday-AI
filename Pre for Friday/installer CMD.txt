@@ -1,0 +1,9 @@
+# Install these in your Command Panel before running the Friday AI.
+
+
+pip install customtkinter edge-tts pygame SpeechRecognition python-dotenv google-genai yt-dlp pystray Pillow numpy pyaudiowpatch comtypes pycaw screen-brightness-control psutil
+
+
+
+
+Made By - Krishna Kumar Patel

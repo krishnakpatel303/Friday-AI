@@ -1,0 +1,41 @@
+[12:38:31] Wake word triggered: play friday
+[12:39:00] Wake word triggered: hey friday can you increase the volume
+[12:40:07] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[12:54:01] Instant wake: hey friday -> hey friday
+[12:56:00] Instant wake: things friday -> things friday
+[12:56:09] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:16:44] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:17:08] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:36:51] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:37:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:26] loopback disabled: index 16 is out of bounds for axis 0 with size 16
+[13:38:44] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:44] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:45] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:45] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:45] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:45] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:45] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:46] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:46] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:46] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:47] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:47] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:57] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:57] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:57] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:57] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:57] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:58] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:59] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:59] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:38:59] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:39:42] pycaw activate failed: 'AudioDevice' object has no attribute 'Activate'
+[13:39:42] loopback disabled: index 16 is out of bounds for axis 0 with size 16
+[13:45:43] loopback error: index 16 is out of bounds for axis 0 with size 16

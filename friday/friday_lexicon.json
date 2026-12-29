@@ -1,0 +1,41 @@
+{
+  "autocorrect": {
+    "yuotube": "youtube",
+    "yutube": "youtube",
+    "yotube": "youtube",
+    "gogle": "google",
+    "googel": "google",
+    "vscod": "vscode",
+    "vsocde": "vscode",
+    "chorme": "chrome",
+    "spotiify": "spotify",
+    "explian": "explain",
+    "pronounciation": "pronunciation",
+    "algoritm": "algorithm",
+    "pyhton": "python",
+    "javascrpt": "javascript",
+    "ayodhya": "Ayodhya",
+    "devkali": "Devkali",
+    "hinglish": "Hinglish"
+  },
+  "pronunciation": {
+    "\\bAPI\\b": "A P I",
+    "\\bUI\\b": "U I",
+    "\\bGUI\\b": "gooey",
+    "\\bSQL\\b": "sequel",
+    "\\bJSON\\b": "Jay-son",
+    "\\bURL\\b": "U R L",
+    "\\bCLI\\b": "C L I",
+    "\\bPvP\\b": "P v P",
+    "\\bCBSE\\b": "C B S E",
+    "\\bNCERT\\b": "N C E R T",
+    "\\bRAM\\b": "ram",
+    "\\bGPU\\b": "G P U",
+    "\\bCPU\\b": "C P U",
+    "\\bAI\\b": "A I",
+    "\\bTTS\\b": "text to speech",
+    "\\bGIF\\b": "jif",
+    "\\bAyodhya\\b": "A-yodh-ya",
+    "\\bDevkali\\b": "Dev-ka-li"
+  }
+}

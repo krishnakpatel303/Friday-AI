@@ -1,0 +1,26 @@
+{
+  "font_style": "Modern Clean",
+  "hi_voice": "hi-IN-SwaraNeural",
+  "en_voice": "en-IN-NeerjaNeural",
+  "voice_rate": 10,
+  "voice_enabled": true,
+  "sound_fx_enabled": true,
+  "always_on_top": false,
+  "run_on_startup": false,
+  "hud_preset": "Futurism",
+  "stage_height": "Balanced",
+  "show_rings": true,
+  "show_wave": true,
+  "show_telemetry": true,
+  "bubble_font_size": 17,
+  "bubble_max_width": 520,
+  "show_timestamps": false,
+  "window_pos": [
+    145,
+    0
+  ],
+  "window_size": [
+    1120,
+    749
+  ]
+}
