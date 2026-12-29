@@ -1,4 +1,4 @@
-# Install these in your Command Panel before running the Friday AI.
+# Install these in your Command Panel before running the Friday AI. Just Copy and Paste these in your CMD and install them.
 
 
 pip install customtkinter edge-tts pygame SpeechRecognition python-dotenv google-genai yt-dlp pystray Pillow numpy pyaudiowpatch comtypes pycaw screen-brightness-control psutil
